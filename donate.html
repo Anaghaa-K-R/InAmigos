@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate - InAmigos Foundation</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar" style="background: transparent; position: absolute;">
+        <div class="logo">IN<span>AMIGOS</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+        </ul>
+    </nav>
+
+    <div class="dual-view-container">
+        <div class="dual-view-left" style="background-image: url('assets/bg_2_1777912601954.png');">
+            <div class="dual-left-content">
+                <h1>Support Our Cause</h1>
+                <p>Your contribution directly funds education, healthcare, and environmental conservation initiatives across the country. Together, we can make a lasting impact.</p>
+            </div>
+        </div>
+        <div class="dual-view-right">
+            <div class="form-container">
+                <h2>Make a Donation</h2>
+                <p>Fill out the form below to proceed with your secure donation.</p>
+                
+                <form action="#" method="POST">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required placeholder="john@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="amount">Donation Amount ($)</label>
+                        <input type="number" id="amount" name="amount" required placeholder="50">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message (Optional)</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Leave a note for us..."></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Donate Now</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

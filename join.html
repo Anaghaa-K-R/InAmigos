@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join Us - InAmigos Foundation</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar" style="background: transparent; position: absolute;">
+        <div class="logo">IN<span>AMIGOS</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+        </ul>
+    </nav>
+
+    <div class="dual-view-container">
+        <div class="dual-view-left" style="background-image: url('assets/bg_1_1777912573906.png');">
+            <div class="dual-left-content">
+                <h1>Become a Member</h1>
+                <p>Join our core community to get exclusive updates, participate in organizational decisions, and be at the forefront of our initiatives.</p>
+            </div>
+        </div>
+        <div class="dual-view-right">
+            <div class="form-container">
+                <h2>Join the Community</h2>
+                <p>Register to become an official member of the InAmigos Foundation.</p>
+                
+                <form action="#" method="POST">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Jane Doe">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required placeholder="jane@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="+1 234 567 8900">
+                    </div>
+                    <div class="form-group">
+                        <label for="reason">Why do you want to join?</label>
+                        <textarea id="reason" name="reason" rows="4" placeholder="Tell us briefly..."></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Submit Application</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
