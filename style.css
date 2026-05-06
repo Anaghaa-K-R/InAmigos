@@ -84,6 +84,10 @@ span {
     color: white;
 }
 
+.menu-toggle {
+    display: none;
+}
+
 .nav-links {
     list-style: none;
     display: flex;
@@ -541,7 +545,7 @@ span {
 /* Volunteers Section (Speakers Layout) */
 #volunteers {
     padding: 8rem 5%;
-    background: #9CAF88; /* Non-flashy Sage Green */
+    background:#DDE5D8; /* Non-flashy Sage Green */
     color: white;
     overflow: hidden;
 }
@@ -747,7 +751,7 @@ span {
 /* Footer */
 footer {
     padding: 6rem 10% 2rem;
-    background: #9CAF88;
+    background: #DDE5D8;
     color: white;
 }
 
@@ -814,4 +818,37 @@ footer {
     .journey-image {
         width: 100%;
     }
+
+    .menu-toggle {
+        display: block;
+        font-size: 30px;
+        cursor: pointer;
+    }
+    .nav-links {
+    position: fixed;
+    top: 0;
+    right: -100%;
+
+    width: 230px;
+    height: 100vh;
+
+    background: #BFD8B8;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    padding-top: 100px;
+    padding-left: 30px;
+
+    gap: 25px;
+
+    transition: 0.4s ease;
+}
+.nav-links.active {
+    right: 0;
+}
+  .menu-toggle {
+    color: #4F6F52;
+}
 }
