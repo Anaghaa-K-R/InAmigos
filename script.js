@@ -42,13 +42,13 @@ document.addEventListener("DOMContentLoaded", () => {
     
     // Placeholder images (swap paths later)
     const images = [
-        'assets/media__1777912082603.png',
-        'assets/media__1777912102981.png',
-        'assets/media__1777912115971.png',
-        'assets/hand_left_1777912743615.png',
-        'assets/bg_1_1777912573906.png',
-        'assets/bg_2_1777912601954.png',
-        'assets/bg_3_1777912637298.png',
+        'assets/img1.jpeg',
+        'assets/img2.jpeg',
+        'assets/img3.jpeg',
+        'assets/img4.jpeg',
+        'assets/img5.jpeg',
+        'assets/img6.jpeg',
+        'assets/img7.jpeg',
     ];
 
     // Duplicate images for infinite loop
